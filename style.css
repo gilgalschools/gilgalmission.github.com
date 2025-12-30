@@ -1,0 +1,132 @@
+
+.header {
+    background: green;
+    padding: 15px;
+}
+
+.logo-title {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+    background: white;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.logo-title h1 {
+    margin: 0;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .logo {
+        width: 45px;
+    }
+
+    .logo-title {
+        gap: 10px;
+    }
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+header {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.motto {
+    color: yellow;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: #0a3d62;
+}
+
+nav a {
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: red;
+}
+
+.section {
+    padding: 20px;
+}
+
+.alt {
+    background: #f0fdf4;
+}
+
+h2 {
+    color: blue;
+}
+
+h3 {
+    color: red;
+}
+
+button {
+    background: green;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: orange;
+}
+
+.leaders {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.leader img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.thanks {
+    color: green;
+    font-weight: bold;
+}
+
+footer {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
